@@ -1,58 +1,58 @@
 On this page, you'll find all of the available CustomCrates commands with their arguments and descriptions.
 
 ## /crate
-Aliases: /crates, /customcrates<br>
-Description: Primary command for CustomCrates.<br>
-Usage: /crate<br>
+Aliases: /crates, /customcrates  
+Description: Primary command for CustomCrates.  
+Usage: /crate  
 
 ## /crate editor
-Aliases: /crate gui<br>
-Description: Open the CustomCrates in-game graphical user editor.<br>
-Usage: /crate editor<br>
+Aliases: /crate gui  
+Description: Open the CustomCrates in-game graphical user editor.  
+Usage: /crate editor  
 
 ## /crate giveall
-Description: Give all players on the server a certain amount of crate keys.<br>
-Usage: /crate giveall <crate> <amount><br>
-Example: /crate giveall default 1<br>
+Description: Give all players on the server a certain amount of crate keys.  
+Usage: /crate giveall <crate> <amount>  
+Example: /crate giveall default 1  
 
 ## /crate give
-Description: Give a player a certain amount of crate keys.<br>
-Usage: /crate give <player> <crate> <amount><br>
-Example: /crate give ProFewGames default 1<br>
+Description: Give a player a certain amount of crate keys.  
+Usage: /crate give <player> <crate> <amount>  
+Example: /crate give ProFewGames default 1  
 
 ## /crate givepouch
 Alias: /crate gp
-Description: Give a player a certain amount of crate pouches.<br>
-Usage: /crate givepouch <player> <crate> <amount><br>
-Example: /crate givepouch ProFewGames default 1<br>
+Description: Give a player a certain amount of crate pouches.  
+Usage: /crate givepouch <player> <crate> <amount>  
+Example: /crate givepouch ProFewGames default 1  
 
 ## /crate info
-Description: Retrieve information about this plugin.<br>
-Usage: /crate info<br>
+Description: Retrieve information about this plugin.  
+Usage: /crate info  
 
 ## /crate list
-Description: List all available crates.<br>
-Usage: /crate list<br>
+Description: List all available crates.  
+Usage: /crate list  
 
 ## /crate open
-Description: Open a crate without a key.<br>
-Usage: /crate open <crate><br>
-Example: /crate open default<br>
+Description: Open a crate without a key.  
+Usage: /crate open <crate>  
+Example: /crate open default  
 
 ## /crate preview
-Description: Preview a crate without physically clicking one.<br>
-Usage: /crate preview <crate><br>
-Example: /crate preview default<br>
+Description: Preview a crate without physically clicking one.  
+Usage: /crate preview <crate>  
+Example: /crate preview default  
 
 ## /crate reload
-Description: Reload the plugin.<br>
-Usage: /crate reload<br>
+Description: Reload the plugin.  
+Usage: /crate reload  
 
 ## /crate remove
-Description: Remove the crate you are looking at.<br>
-Usage: /crate remove<br>
+Description: Remove the crate you are looking at.  
+Usage: /crate remove  
 
 ## /crate set
-Description: Sets a crate at the block you are looking at.<br>
-Usage: /crate set <crate><br>
-Example: /crate set default<br>
+Description: Sets a crate at the block you are looking at.  
+Usage: /crate set <crate>  
+Example: /crate set default  
