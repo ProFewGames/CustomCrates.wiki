@@ -36,7 +36,7 @@ Usage: /crate list
 
 ## /crate open
 Description: Open a crate without a key.  
-Usage: /crate open <crate>  
+Usage: `/crate open <crate>`  
 Example: /crate open default  
 
 ## /crate preview
