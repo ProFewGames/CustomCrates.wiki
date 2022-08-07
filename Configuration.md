@@ -194,7 +194,7 @@ This section accepts an `Integer` value. This section is only applicable to serv
 on other versions will not do anything. This setting will determine the model for the item that is configured from the
 server's resource pack. In other words, this will show a custom texture on the item from a resource pack.
 
-<br>If you wish to explore custom model data further and create your own textures please join our TBA
+<br>If you wish to explore custom model data further and create your own textures please join our discord.
 
 <br>**This section is completely optional and can be left empty.**
 <br>Example:
@@ -210,9 +210,9 @@ This setting determines the flags that the item will have. (e.g Hide Enchantment
 * `flags.enchant.value: true`
 
 ## Enchantments
-This section accepts an `Enum` of type `String` as the enchantment name and a `Integer` as the level. You can find a list
+This section accepts an `Enum` of type `String` as the enchantment name and an `Integer` as the level. You can find a list
 of enchantments [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html). This setting
-determines the enchantments with level that an item has.
+determines the enchantments with the level that an item has.
 <br>**This section is completely optional and can be left empty.**
 <br>Example:
 * `enchantments.protection.name: PROTECTION_ENVIRONMENTAL`
@@ -231,7 +231,7 @@ of how you should enter RGB values. Click [here](https://g.co/kgs/b4Sn8Q) for an
 
 ## Custom Heads
 This section accepts a `UUID` as `String` OR a `Base64` value from [here](https://minecraft-heads.com/). This will apply
-a head skin texture to the player skull. In order for this texture to be applied you must ensure your `item` is a `player skull`
+a head skin texture to the player's skull. In order for this texture to be applied, you must ensure your `item` is a `player skull`
 <br>Example:
 * `owner: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjhhYzFmYjYzODlhZjlkZDZlYzE1YjFjMjA0N2Q5NjdmZmVmMDI4NDAzMzBjYmIyOWIwZDFhNGE5NTRkNWMxOCJ9fX0=` (Pepe Bass64 Skin)
 * `owner: 069a79f4-44e9-4726-a5be-fca90e38aaf5` (Notch UUID Skin)
