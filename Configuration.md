@@ -1,14 +1,94 @@
-This is the CustomCrates configuration section, in this section we'll run through the config.yml file and what they mean, we'll also run through crate's configuration file and any options that may be applicable in the file.
+This is the CustomCrates configuration section, in this section we'll run through the config.yml file and what they mean,
+we'll also run through crate's configuration file and any options that may be applicable in the file. For ease-of-use please
+consider using the navigator on the right-hand side of this page to navigate to the section you're looking for. This wiki
+page is not for the in-game editor.
 
 # config.yml
-This is the primary configuration file for CustomCrates this will be where you can modify debug settings and set a different language (if preferred)
+This is the primary configuration file for CustomCrates this will be where you can modify debug settings and set a different
+language (if preferred)
 ## language
-This configuration option takes in an enum type. Currently, CustomCrates supports the following languages:
-* SPANISH
-* ENGLISH
+
+This configuration option takes in an `Enum` type from the list below. Currently, CustomCrates supports the following
+languages:
+* `SPANISH`
+* `ENGLISH`
+
 ## debug
-Setting this to `true` will print debugging statements to the console. CustomCrates will no longer suppress warning or error messages, this setting is specifically useful if you're trying to pinpoint any issues you may encounter with the plugin. When creating a ticket on our Discord server we suggest that you have this option set to `true` and submit logs after enabling this setting and running `/crate reload` in-game
+Setting this to `true` will print debugging statements to the console. CustomCrates will no longer suppress warning or error
+messages, this setting is specifically useful if you're trying to pinpoint any issues you may encounter with the plugin.
+When creating a ticket on our Discord server we suggest that you have this option set to `true` and submit logs after
+enabling this setting and running `/crate reload` in-game
 
 # default.yml(crate file)
-### Hello World
-Hello World
+
+## Crate
+This section controls the crate settings.
+
+### identifier
+This section accepts any `String` with the exception of `whitespaces`, all whitespaces will be rectified by CustomCrates
+automatically into `underscores`. This setting is purely for identification purposes and will not change the in-game display
+of the crate. (e.g via `/crate give` that will use this identifier)
+Example:
+* `Crate.identifier: "Default"`
+
+### display
+This section accepts any `String` including `ChatColor` or `Hex Codes`(with 1.16+). This setting will change any visible
+text regarding the crate. (e.g when a player previews this crate)
+Example:
+* `Crate.display: "&3&lDefault Crate"` (Server Versions <1.16)
+* `Crate.display: "#1d4fab&lDefault Crate"` (Server Versions >=1.16)
+
+### open-commands
+This section accepts a `List` of `String`. This setting will determine the commands that run when a player originally opens
+a crate. Keep in mind that this is `NOT` the commands that will execute when a prize is won `ONLY` when a crate is opened.
+Example:
+* `Crate.open-commands:`<br>
+`- "[bc]&e&l%player% &b&lis opening the crate &e&l%crate%"&b&l.`
+
+### block
+This section accepts a `Material` of `String` that is a `Block`. This setting is the block that is your crate.
+Example:
+* `Crate.block: CHEST`
+
+### spin
+This section accepts an `Enum` value of `String` from the list found below. The current available spin types are:
+* `CSGO` (This is a CSGO style where 7 prizes can be viewed but only the middle prize is won)
+* `ROULETTE` (This is a style where only one prize will spin in the middle of the GUI)
+* `NONE` (This is a quick prize option where the crate is instantly opened. This is specifically useful when running pouches)
+
+### spin time
+This section accepts a `Long` value. This is the amount of time before the crate is automatically closed. Keep in mind that
+each spin time dynamically scales with this spin time to now allot for uneven silence at the end of a spin. This time value
+is in `milliseconds` whereas `1 second` = `1000 milliseconds`.
+Example:
+* `Crate.spin time: 2500` (2.5 seconds)
+
+### open sound
+This section accepts a `Sound` value of `String` correlating to your server version. This setting is the sound that plays
+when your crate is opened.
+Example:
+* `Crate.open sound: BLOCK_CHEST_OPEN`
+
+### spin sound
+This section accepts a `Sound` value of `String` correlating to your server version. This setting is the sound that plays
+when your crate spins. This sound is not played when the `spin` is of type `NONE`.
+Example:
+* `Crate.spin sound: BLOCK_NOTE_BLOCK_PLING`
+
+### win sound
+This section accepts a `Sound` value of `String` correlating to your server version. This setting is the sound that plays
+when the spin cycle stops and a prize is won.
+Example:
+* `Crate.win sound: ENTITY_EXPERIENCE_ORB_PICKUP`
+
+## Key
+This section handles the in-game key item that is used to open a crate.<br>
+_***Please view the `item configuration` section by using the navigator on the right***_ // TODO Link to `item configuration` to item section
+
+## Pouch
+This section handles the in-game pouch item.<br>
+_***Please view the `item configuration` section by using the navigator on the right***_ // TODO Link to `item configuration` to item section
+
+## Hologram
+This section handles the in-game hologram that appears above this crate. `Note`: Any changes to this section will be visible
+upon `restart` or after the execution of the command `/crate reload`
