@@ -133,3 +133,6 @@ or equivalent to `1.5` percent. If you wish to keep it simple at `100` percent t
 to `100` percent.
 <br>Example:
 * `Prizes.diamond.chance: 50.0`
+
+# Item Configuration
+Hello World
