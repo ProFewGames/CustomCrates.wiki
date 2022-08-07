@@ -92,3 +92,44 @@ _***Please view the `item configuration` section by using the navigator on the r
 ## Hologram
 This section handles the in-game hologram that appears above this crate. `Note`: Any changes to this section will be visible
 upon `restart` or after the execution of the command `/crate reload`
+
+### Lines
+This section accepts a `List` of `String`. This is the in-game hologram that appears above the crate. This hologram scales
+dynamically with the number of lines you have configured here respectively. Leave this list `empty` if you do not wish to
+use CustomCrates built-in holograms<br>
+Example:
+* `hologram.lines:`<br>
+`- "&7(&eRight Click &7to open)"`<br>
+`- "&7(&eLeft Click &7to preview)"`
+
+### Items
+CustomCrates no longer supports virtual items in holograms. This feature is `to be removed`.
+
+## Prizes
+This section controls all of the prizes that appear in the crate.<br> **Note:**
+`This item is only virtual inside the crate and is used to represent a prize. If you want to give the player an item when they win this prize please add a GIVE command to the list of prize commands`
+<br>_***Please view the `item configuration` section by using the navigator on the right***_ // TODO Link to `item configuration` to item section
+
+### Commands
+This section accepts a `List` of `String`. These are the commands that run after a player wins a prize. Use the placeholder
+`%player%` in replacement of the player name who won the prize. Keep in mind that this command is executed as `Console`
+thus you should not include the `Slash` behind the command you wish to execute unless said command has a `Double Slash`.
+
+<br>** Incorrect **
+<br>`"/say Hello World"`
+<br>** Correct **
+<br>`"say Hello World"`
+
+<br>Example:
+* `Prizes.diamond.commands:`
+<br>`- "[bc]&e%player% &bhas won &e2&bx &1&lDIAMONDS!"`
+<br>`- "minecraft:give %player% diamond 2"`
+
+### Chance
+This section accepts a `Double`. This is the chance of a player winning this prize. **Note:** This chance is not out of `100%`
+but instead this chance is out of the sum all prizes. So if all the chances in your crate's prize pool adds up to `50` percent
+and you have a prize that has a `0.3` percent chance, then the chance of said player winning said prize is actually `0.3/50`
+or equivalent to `1.5` percent. If you wish to keep it simple at `100` percent then ensure all of your prizes chances add up
+to `100` percent.
+<br>Example:
+* `Prizes.diamond.chance: 50.0`
