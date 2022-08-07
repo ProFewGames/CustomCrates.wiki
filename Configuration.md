@@ -1,6 +1,6 @@
 This is the CustomCrates configuration section, in this section we'll run through the config.yml file and what they mean,
-we'll also run through crate's configuration file and any options that may be applicable in the file. For ease-of-use please
-consider using the navigator on the right-hand side of this page to navigate to the section you're looking for. This wiki
+we'll also run through the crate's configuration file and any options that may be applicable in the file. _For ease of use please_
+_consider using the navigator on the right-hand side of this page to navigate to the section you're looking for._ This wiki
 page is not for the in-game editor.
 
 # config.yml
