@@ -83,11 +83,11 @@ Example:
 
 ## Key
 This section handles the in-game key item that is used to open a crate.<br>
-_***Please view the `item configuration` section by using the navigator on the right***_ // TODO Link to `item configuration` to item section
+_***Please view the `[Item Configuration](https://github.com/ProFewGames/CustomCrates/wiki/Configuration#item-configuration)` section by using the navigator on the right OR clicking on the highlighted link***
 
 ## Pouch
 This section handles the in-game pouch item.<br>
-_***Please view the `item configuration` section by using the navigator on the right***_ // TODO Link to `item configuration` to item section
+_***Please view the `[Item Configuration](https://github.com/ProFewGames/CustomCrates/wiki/Configuration#item-configuration)` section by using the navigator on the right OR clicking on the highlighted link***_
 
 ## Hologram
 This section handles the in-game hologram that appears above this crate. `Note`: Any changes to this section will be visible
@@ -108,7 +108,7 @@ CustomCrates no longer supports virtual items in holograms. This feature is `to 
 ## Prizes
 This section controls all of the prizes that appear in the crate.<br> **Note:**
 `This item is only virtual inside the crate and is used to represent a prize. If you want to give the player an item when they win this prize please add a GIVE command to the list of prize commands`
-<br>_***Please view the `item configuration` section by using the navigator on the right***_ // TODO Link to `item configuration` to item section
+<br>_***Please view the `[Item Configuration](https://github.com/ProFewGames/CustomCrates/wiki/Configuration#item-configuration)` section by using the navigator on the right OR clicking on the highlighted link***_
 
 ### Commands
 This section accepts a `List` of `String`. These are the commands that run after a player wins a prize. Use the placeholder
