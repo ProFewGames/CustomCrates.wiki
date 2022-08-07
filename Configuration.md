@@ -42,7 +42,7 @@ Example:
 
 ### open-commands
 This section accepts a `List` of `String`. This setting will determine the commands that run when a player originally opens
-a crate. Keep in mind that this is `NOT` the commands that will execute when a prize is won `ONLY` when a crate is opened.
+a crate. Keep in mind that these are `NOT` the commands that will execute when a prize is won `ONLY` when a crate is opened.
 Example:
 * `Crate.open-commands:`<br>
 `- "[bc]&e&l%player% &b&lis opening the crate &e&l%crate%"&b&l.`
@@ -53,7 +53,7 @@ Example:
 * `Crate.block: CHEST`
 
 ### spin
-This section accepts an `Enum` value of `String` from the list found below. The current available spin types are:
+This section accepts an `Enum` value of `String` from the list found below. The currently available spin types are:
 * `CSGO` (This is a CSGO style where 7 prizes can be viewed but only the middle prize is won)
 * `ROULETTE` (This is a style where only one prize will spin in the middle of the GUI)
 * `NONE` (This is a quick prize option where the crate is instantly opened. This is specifically useful when running pouches)
@@ -131,9 +131,9 @@ thus you should not include the `Slash` behind the command you wish to execute u
 
 ### Chance
 This section accepts a `Double`. This is the chance of a player winning this prize. **Note:** This chance is not out of `100%`
-but instead this chance is out of the sum all prizes. So if all the chances in your crate's prize pool adds up to `50` percent
-and you have a prize that has a `0.3` percent chance, then the chance of said player winning said prize is actually `0.3/50`
-or equivalent to `1.5` percent. If you wish to keep it simple at `100` percent then ensure all of your prizes chances add up
+but instead, this chance is out of the sum of all prizes. So if all the chances in your crate's prize pool add up to `50` percent
+and you have a prize that has a `0.3` percent chance, then the chance of the said player winning said prize is actually `0.3/50`
+or equivalent to `1.5` percent. If you wish to keep it simple at `100` percent then ensure all of your prize chances add up
 to `100` percent.
 <br>Example:
 * `Prizes.diamond.chance: 50.0`
@@ -175,8 +175,8 @@ is applied to the item to give it the enchantment effect, this fake enchantment 
 
 ## Unbreakable
 This section accepts a `Boolean` value. This will determine if the item is unbreakable or not. If this option is true
-then an indicator will appear on the item as "Unbreakable", if you wish to remove this indicator but still keep the
-item as unbreakable then add the corresponding flag in the flags section of this item.
+then an indicator will appear on the item as "Unbreakable" if you wish to remove this indicator but still keep the
+item as unbreakable then adds the corresponding flag in the flags section of this item. View [this](https://github.com/ProFewGames/CustomCrates/wiki/Configuration#item-flags) for more flag information.
 <br>**This section is completely optional and can be left empty. Default: false**
 <br>Example:
 * `unbreakable: false`
@@ -190,9 +190,9 @@ This section accepts a `List` of type `String`. This is the list of lore that ap
 * `- "&b&lFound in the ruins!"`
 
 ## Custom Model Data
-This section accepts a `Integer` value. This section is only applicable to server versions `1.14+`, configuring this section
+This section accepts an `Integer` value. This section is only applicable to server versions `1.14+`, configuring this section
 on other versions will not do anything. This setting will determine the model for the item that is configured from the
-server's resource pack. In other words this will show a custom texture on the item from a resource pack.
+server's resource pack. In other words, this will show a custom texture on the item from a resource pack.
 
 <br>If you wish to explore custom model data further and create your own textures please join our TBA
 
@@ -201,9 +201,37 @@ server's resource pack. In other words this will show a custom texture on the it
 * `model: 0`
 
 ## Item Flags
-This section accepts an `Enum` of type `String`. You can find a list of item flags [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
+This section accepts an `Enum` of type `String` as the flag name and a `Boolean` as containing the flag.
+You can find a list of item flags [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
 This setting determines the flags that the item will have. (e.g Hide Enchantments, Hide Unbreakable, etc...)
 <br>**This section is completely optional and can be left empty.**
 <br>Example:
 * `flags.enchant.name: HIDE_ENCHANTS`
 * `flags.enchant.value: true`
+
+## Enchantments
+This section accepts an `Enum` of type `String` as the enchantment name and a `Integer` as the level. You can find a list
+of enchantments [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/enchantments/Enchantment.html). This setting
+determines the enchantments with level that an item has.
+<br>**This section is completely optional and can be left empty.**
+<br>Example:
+* `enchantments.protection.name: PROTECTION_ENVIRONMENTAL`
+* `enchantments.protection.level: 3`
+
+## Leather Armor Color
+This section accepts an `Enum` of type `Color` as of version `5.0.0` manual configuration of color is `not possible` thus
+users are advised to use the `in-game` editor to input the leather armor color. This can be achieved by first selecting
+any piece of `Leather Armor` as the material in the `item editor` then an `ink sac` will appear in the `Inventory` once
+you click on that `ink sac` a dialog will prompt you to enter `RGB values` for the armor color. Located `below` is an example
+of how you should enter RGB values. Click [here](https://g.co/kgs/b4Sn8Q) for an RGB color picker.
+<br>Example:
+* `255, 0, 0` (Red)
+* `0, 251, 255` (Aqua)
+* `0, 255, 47` (Green)
+
+## Custom Heads
+This section accepts a `UUID` as `String` OR a `Base64` value from [here](https://minecraft-heads.com/). This will apply
+a head skin texture to the player skull. In order for this texture to be applied you must ensure your `item` is a `player skull`
+<br>Example:
+* `owner: eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjhhYzFmYjYzODlhZjlkZDZlYzE1YjFjMjA0N2Q5NjdmZmVmMDI4NDAzMzBjYmIyOWIwZDFhNGE5NTRkNWMxOCJ9fX0=` (Pepe Bass64 Skin)
+* `owner: 069a79f4-44e9-4726-a5be-fca90e38aaf5` (Notch UUID Skin)
