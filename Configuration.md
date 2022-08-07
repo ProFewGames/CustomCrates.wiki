@@ -3,6 +3,8 @@ we'll also run through the crate's configuration file and any options that may b
 _consider using the navigator on the right-hand side of this page to navigate to the section you're looking for._ This wiki
 page is not for the in-game editor.
 
+<br>If you wish to see an example of how crates should be configured please click [Example Crate](https://github.com/ProFewGames/CustomCrates/blob/master/src/main/resources/example_crate.yml)
+
 # config.yml
 This is the primary configuration file for CustomCrates this will be where you can modify debug settings and set a different
 language (if preferred)
@@ -110,6 +112,8 @@ This section controls all of the prizes that appear in the crate.<br> **Note:**
 `This item is only virtual inside the crate and is used to represent a prize. If you want to give the player an item when they win this prize please add a GIVE command to the list of prize commands`
 <br>_***Please view the [Item Configuration](https://github.com/ProFewGames/CustomCrates/wiki/Configuration#item-configuration) section by using the navigator on the right OR clicking on the highlighted link***_
 
+<br>If you wish to see an example of how prizes should be configured please click [Example Prize](https://github.com/ProFewGames/CustomCrates/blob/master/src/main/resources/example_crate.yml)
+
 ### Commands
 This section accepts a `List` of `String`. These are the commands that run after a player wins a prize. Use the placeholder
 `%player%` in replacement of the player name who won the prize. Keep in mind that this command is executed as `Console`
@@ -135,4 +139,71 @@ to `100` percent.
 * `Prizes.diamond.chance: 50.0`
 
 # Item Configuration
-Hello World
+
+## Item
+This section accepts a `Material` of type `String`. Since this is version-dependent you'll have to search a Material list
+for the version of your server.
+<br>Example:
+* `item: DIAMOND`
+
+## Durability
+This section accepts a `Short` value. This is how damaged the item is. Every item has different durability so you'll
+have to experiment with this value or look up item durability.
+<br>**This section is completely optional and can be left empty. Default: 0**
+<br>Example:
+* `durability: 0`
+
+## Amount
+This section accepts an `Integer` value. This is how many of the item there is.
+<br>**This section is completely optional and can be left empty. Default: 1**
+<br>Example:
+* `amount: 1`
+
+## Name
+This section accepts a `String` value and can contain `ChatColor` or `Hex Color`. This is the display name of the item.
+<br>**This section is completely optional and can be left empty. If you want no name for this item you can input this as " "**
+<br>Example:
+* `name: "&b&lDIAMONDS!!"`
+* `name: " "` (This will give the item no name and will appear as blank)
+
+## Glow
+This section accepts a `Boolean` value. This will determine if the item is "glowing". Glowing is a fake enchantment that
+is applied to the item to give it the enchantment effect, this fake enchantment will not appear in the item's lore.
+<br>**This section is completely optional and can be left empty. Default: false**
+<br>Example:
+* `glow: false`
+
+## Unbreakable
+This section accepts a `Boolean` value. This will determine if the item is unbreakable or not. If this option is true
+then an indicator will appear on the item as "Unbreakable", if you wish to remove this indicator but still keep the
+item as unbreakable then add the corresponding flag in the flags section of this item.
+<br>**This section is completely optional and can be left empty. Default: false**
+<br>Example:
+* `unbreakable: false`
+
+## Lore
+This section accepts a `List` of type `String`. This is the list of lore that appears on the item respectively.
+<br>**This section is completely optional and can be left empty.**
+<br>Example:
+* `lore:`
+* `- "&b&lOnly the gods shall hold the power of this item"`
+* `- "&b&lFound in the ruins!"`
+
+## Custom Model Data
+This section accepts a `Integer` value. This section is only applicable to server versions `1.14+`, configuring this section
+on other versions will not do anything. This setting will determine the model for the item that is configured from the
+server's resource pack. In other words this will show a custom texture on the item from a resource pack.
+
+<br>If you wish to explore custom model data further and create your own textures please join our TBA
+
+<br>**This section is completely optional and can be left empty.**
+<br>Example:
+* `model: 0`
+
+## Item Flags
+This section accepts an `Enum` of type `String`. You can find a list of item flags [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/inventory/ItemFlag.html).
+This setting determines the flags that the item will have. (e.g Hide Enchantments, Hide Unbreakable, etc...)
+<br>**This section is completely optional and can be left empty.**
+<br>Example:
+* `flags.enchant.name: HIDE_ENCHANTS`
+* `flags.enchant.value: true`
