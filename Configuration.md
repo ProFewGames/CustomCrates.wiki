@@ -138,6 +138,12 @@ to `100` percent.
 <br>Example:
 * `Prizes.diamond.chance: 50.0`
 
+### Give Item
+This section accepts a `Boolean`. If set to `true`, when this prize is won the display item is given to the player. Otherwise,
+if `false` this will do nothing.
+<br>Example:
+* `Prizes.diamond.give item: true`
+
 # Item Configuration
 
 ## Item
